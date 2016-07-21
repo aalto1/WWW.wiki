@@ -1,6 +1,6 @@
-# Welcome FPGO wiki!
+# Welcome Selecta wiki!
 ## Introduction
-The aim of FPGO is to provide a first fast filtering phase into a cascading ranking environment. Modern search engines hugely exploits pruning and tearing to achieve their impressive performance. 
+The aim of Selecta is to provide a first fast filtering phase into a cascading ranking environment. Modern search engines hugely exploits pruning and tearing to achieve their impressive performance. 
 
 ## Background and Related work
 Modern search engines's architecture use a cascade of rankers. The Web is inherently enormous and even the largest clusters of computers are not able to handle online queries over the full data set. For this reason we need a certain kind of layering that allows us to filter out the documents that are unlikely to give relevant results to a specific query, in a way that we can process just a small subset of the whole collection and in this way improve our search engine performance.
